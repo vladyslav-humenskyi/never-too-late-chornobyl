@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дякуємо — Never Too Late</title>
+    <meta
+      name="description"
+      content="Ваше замовлення підтверджено. Лист-підтвердження надішле платформа оплати."
+    />
+    <link rel="alternate" hreflang="en" href="../order-confirmed.html" />
+    <link rel="alternate" hreflang="uk" href="./order-confirmed.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="order-confirmed">
+    <load src="partials/ua/header.html" page="order-confirmed" shop="" />
+    <load src="partials/ua/mobile-menu.html" page="order-confirmed" shop="" />
+
+    <main class="page-main">
+      <section class="order" aria-labelledby="order-title">
+        <div class="container order-container">
+          <p class="mono-label order-number">Замовлення #——</p>
+          <h1 class="order-title" id="order-title">Дякуємо</h1>
+          <p class="order-text">
+            Ваше замовлення підтверджено. Лист-підтвердження надішле платформа
+            оплати.
+          </p>
+          <p class="mono-caption">
+            Терміни доставки й відстеження — уточнюються.
+          </p>
+          <a class="btn order-btn" href="./catalog.html"
+            >Продовжити покупки<svg width="18" height="18" aria-hidden="true">
+              <use href="../img/icons.svg#icon-arrow-right"></use></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <load src="partials/ua/footer.html" />
+    <load src="partials/ua/cart-drawer.html" />
+
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>

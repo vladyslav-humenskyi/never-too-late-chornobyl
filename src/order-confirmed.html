@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank you — Never Too Late</title>
+    <meta
+      name="description"
+      content="Your order is confirmed. A confirmation email will come from our checkout platform."
+    />
+    <link rel="alternate" hreflang="en" href="./order-confirmed.html" />
+    <link rel="alternate" hreflang="uk" href="./ua/order-confirmed.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="order-confirmed">
+    <load src="partials/en/header.html" page="order-confirmed" shop="" />
+    <load src="partials/en/mobile-menu.html" page="order-confirmed" shop="" />
+
+    <main class="page-main">
+      <section class="order" aria-labelledby="order-title">
+        <div class="container order-container">
+          <p class="mono-label order-number">Order #——</p>
+          <h1 class="order-title" id="order-title">Thank you</h1>
+          <p class="order-text">
+            Your order is confirmed. A confirmation email will come from our
+            checkout platform.
+          </p>
+          <p class="mono-caption">
+            Delivery times and tracking — to be confirmed.
+          </p>
+          <a class="btn order-btn" href="./catalog.html"
+            >Continue shopping<svg width="18" height="18" aria-hidden="true">
+              <use href="./img/icons.svg#icon-arrow-right"></use></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <load src="partials/en/footer.html" />
+    <load src="partials/en/cart-drawer.html" />
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

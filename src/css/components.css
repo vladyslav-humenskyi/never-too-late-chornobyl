@@ -1,0 +1,251 @@
+/* Logo lockup (header, mobile menu, footer) */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #e8e8da;
+}
+
+.logo-mark {
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.logo-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 0.93;
+  letter-spacing: 0.04em;
+}
+
+.logo-subtitle {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.52em;
+  color: #91b67a;
+}
+
+/* 44×44 icon button / link */
+.icon-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #e8e8da;
+  cursor: pointer;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icon-btn:hover,
+.icon-btn:focus-visible {
+  opacity: 0.5;
+}
+
+.icon-btn svg {
+  display: block;
+}
+
+/* Social placeholders */
+.social-list {
+  display: flex;
+  gap: 4px;
+}
+
+/* EN | UA language switch */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 4px;
+}
+
+.lang-switch li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-switch li + li::before {
+  content: '|';
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.33;
+  color: #a7ada6;
+  opacity: 0.5;
+}
+
+.lang-switch-link {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.33;
+  color: #a7ada6;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lang-switch-link[aria-current='true'] {
+  color: #91b67a;
+  text-decoration: underline;
+}
+
+.lang-switch-link:hover,
+.lang-switch-link:focus-visible {
+  opacity: 0.5;
+}
+
+/* Light pages (catalog, product, order, info) */
+.page-main {
+  background-color: #f3f2ea;
+  color: #101715;
+}
+
+/* Primary button (moss) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: #91b67a;
+  color: #101715;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.43;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  opacity: 0.5;
+}
+
+.btn svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* "Shop all →" text link */
+.arrow-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.43;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.arrow-link:hover,
+.arrow-link:focus-visible {
+  opacity: 0.5;
+}
+
+.arrow-link-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Underlined inline link */
+.text-link {
+  text-decoration: underline;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-link:hover,
+.text-link:focus-visible {
+  opacity: 0.5;
+}
+
+/* Mono/Label and Mono/Caption text styles */
+.mono-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.33;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #4e5a52;
+}
+
+.mono-caption {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #4e5a52;
+}
+
+/* Breadcrumb: Home › Shop › … */
+.breadcrumb-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.43;
+  color: #4e5a52;
+}
+
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumb-item [aria-current='page'] {
+  color: #101715;
+}
+
+.breadcrumb-sep {
+  display: block;
+  flex-shrink: 0;
+}
+
+.breadcrumb-link {
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.breadcrumb-link:hover,
+.breadcrumb-link:focus-visible {
+  opacity: 0.5;
+}
+
+/* Shared backdrop of the cart drawer and size guide dialogs */
+.cart::backdrop,
+.size-guide::backdrop {
+  background-color: rgba(16, 23, 21, 0.72);
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}

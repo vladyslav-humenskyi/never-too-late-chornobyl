@@ -1,0 +1,43 @@
+<dialog class="cart is-empty" id="cart" aria-labelledby="cart-title" data-cart>
+  <div class="cart-panel">
+    <div class="cart-head">
+      <h2 class="cart-title" id="cart-title">
+        Кошик<span data-cart-title-count></span>
+      </h2>
+      <button
+        class="icon-btn cart-close"
+        type="button"
+        aria-label="Закрити кошик"
+        data-cart-close
+      >
+        <svg width="22" height="22" aria-hidden="true">
+          <use href="../img/icons.svg#icon-close"></use>
+        </svg>
+      </button>
+    </div>
+    <ul class="cart-list" data-cart-list></ul>
+    <div class="cart-summary">
+      <p class="cart-subtotal">
+        <span class="cart-subtotal-label">Разом</span>
+        <span class="cart-subtotal-value" data-cart-subtotal>€0</span>
+      </p>
+      <p class="cart-caption">Доставка й податки — на етапі оплати</p>
+      <a class="btn cart-checkout" href="./order-confirmed.html"
+        >Оформити замовлення</a
+      >
+      <button class="cart-continue" type="button" data-cart-close>
+        Продовжити покупки
+      </button>
+      <p class="cart-caption cart-secure">
+        Безпечна оплата через платформу — уточнюється
+      </p>
+    </div>
+    <div class="cart-empty">
+      <p class="cart-empty-text">Кошик порожній</p>
+      <a class="btn" href="./catalog.html"
+        >До магазину<svg width="18" height="18" aria-hidden="true">
+          <use href="../img/icons.svg#icon-arrow-right"></use></svg
+      ></a>
+    </div>
+  </div>
+</dialog>

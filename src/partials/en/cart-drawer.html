@@ -1,0 +1,41 @@
+<dialog class="cart is-empty" id="cart" aria-labelledby="cart-title" data-cart>
+  <div class="cart-panel">
+    <div class="cart-head">
+      <h2 class="cart-title" id="cart-title">
+        Cart<span data-cart-title-count></span>
+      </h2>
+      <button
+        class="icon-btn cart-close"
+        type="button"
+        aria-label="Close cart"
+        data-cart-close
+      >
+        <svg width="22" height="22" aria-hidden="true">
+          <use href="./img/icons.svg#icon-close"></use>
+        </svg>
+      </button>
+    </div>
+    <ul class="cart-list" data-cart-list></ul>
+    <div class="cart-summary">
+      <p class="cart-subtotal">
+        <span class="cart-subtotal-label">Subtotal</span>
+        <span class="cart-subtotal-value" data-cart-subtotal>€0</span>
+      </p>
+      <p class="cart-caption">Shipping and taxes calculated at checkout</p>
+      <a class="btn cart-checkout" href="./order-confirmed.html">Checkout</a>
+      <button class="cart-continue" type="button" data-cart-close>
+        Continue shopping
+      </button>
+      <p class="cart-caption cart-secure">
+        Secure checkout by platform — to be confirmed
+      </p>
+    </div>
+    <div class="cart-empty">
+      <p class="cart-empty-text">Your cart is empty</p>
+      <a class="btn" href="./catalog.html"
+        >Shop all<svg width="18" height="18" aria-hidden="true">
+          <use href="./img/icons.svg#icon-arrow-right"></use></svg
+      ></a>
+    </div>
+  </div>
+</dialog>

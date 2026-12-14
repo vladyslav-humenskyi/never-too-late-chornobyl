@@ -1,13 +1,214 @@
-<!DOCTYPE html>
-<html lang="uk">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GoIT · Домашнє завдання</title>
+    <title>Never Too Late — Chornobyl Merch</title>
+    <meta
+      name="description"
+      content="Merch inspired by Chornobyl, its history, and the places nature is reclaiming."
+    />
+    <link rel="alternate" hreflang="en" href="./index.html" />
+    <link rel="alternate" hreflang="uk" href="./ua/index.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap"
+    />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body>
-    <!-- Розмітку додавай тут за технічним завданням -->
+  <body data-page="index">
+    <load src="partials/en/header.html" page="index" shop="" />
+    <load src="partials/en/mobile-menu.html" page="index" shop="" />
+
+    <main>
+      <section class="hero">
+        <picture class="hero-bg">
+          <source
+            media="(min-width: 1440px)"
+            srcset="./img/hero/hero-desktop.jpg"
+            width="1440"
+            height="780"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="./img/hero/hero-tablet.jpg"
+            width="768"
+            height="880"
+          />
+          <img
+            src="./img/hero/hero-mobile.jpg"
+            srcset="
+              ./img/hero/hero-mobile.jpg    1x,
+              ./img/hero/hero-mobile@2x.jpg 2x
+            "
+            width="390"
+            height="720"
+            alt="Abandoned Ferris wheel in Pripyat overgrown with trees under a stormy sky"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="container hero-container">
+          <p class="hero-eyebrow">51.3896° N · 30.0940° E</p>
+          <h1 class="hero-title">Nature always finds a way.</h1>
+          <p class="hero-text">
+            Merch inspired by Chornobyl, its history, and the places nature is
+            reclaiming.
+          </p>
+        </div>
+      </section>
+
+      <section class="trust" aria-label="Why Never Too Late">
+        <div class="container">
+          <ul class="trust-list">
+            <li class="trust-item">
+              <svg class="trust-icon" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-leaf"></use></svg
+              >Independent Ukrainian brand
+            </li>
+            <li class="trust-item">
+              <svg class="trust-icon" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-pencil"></use></svg
+              >Designed in Ukraine
+            </li>
+            <li class="trust-item">
+              <svg class="trust-icon" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-book"></use></svg
+              >A story behind every print
+            </li>
+            <li class="trust-item">
+              <svg class="trust-icon" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-truck"></use></svg
+              >Shipping — to be confirmed
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="featured" id="featured">
+        <div class="container featured-container">
+          <div class="featured-head">
+            <h2 class="featured-title">Featured</h2>
+            <a class="arrow-link" href="./catalog.html"
+              >Shop all<svg
+                class="arrow-link-icon"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <use href="./img/icons.svg#icon-arrow-right"></use></svg
+            ></a>
+          </div>
+          <ul class="featured-list">
+            <li class="featured-item">
+              <a class="product-card" href="./product.html?id=hoodie">
+                <div class="product-card-media">
+                  <img
+                    class="product-card-img"
+                    src="./img/products/hoodie.jpg"
+                    srcset="
+                      ./img/products/hoodie.jpg    344w,
+                      ./img/products/hoodie@2x.jpg 688w
+                    "
+                    sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                    width="344"
+                    height="430"
+                    alt="Black hoodie with a print of an apartment block in a wreath of leaves"
+                    loading="lazy"
+                  />
+                  <span class="product-card-badge">New</span>
+                </div>
+                <div class="product-card-info">
+                  <p class="product-card-category">Clothing</p>
+                  <h3 class="product-card-title">Never Too Late Hoodie</h3>
+                  <p class="product-card-price">€69</p>
+                </div>
+              </a>
+            </li>
+            <li class="featured-item">
+              <a class="product-card" href="./product.html?id=wheel">
+                <div class="product-card-media">
+                  <img
+                    class="product-card-img"
+                    src="./img/products/wheel.jpg"
+                    srcset="
+                      ./img/products/wheel.jpg    344w,
+                      ./img/products/wheel@2x.jpg 688w
+                    "
+                    sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                    width="344"
+                    height="430"
+                    alt="Off-white T-shirt with a Pripyat Ferris wheel print"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="product-card-info">
+                  <p class="product-card-category">Clothing</p>
+                  <h3 class="product-card-title">Pripyat Wheel T-Shirt</h3>
+                  <p class="product-card-price">€34</p>
+                </div>
+              </a>
+            </li>
+            <li class="featured-item">
+              <a class="product-card" href="./product.html?id=nature">
+                <div class="product-card-media">
+                  <img
+                    class="product-card-img"
+                    src="./img/products/nature.jpg"
+                    srcset="
+                      ./img/products/nature.jpg    344w,
+                      ./img/products/nature@2x.jpg 688w
+                    "
+                    sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                    width="344"
+                    height="430"
+                    alt="Dark green T-shirt with a print of a window overgrown with ferns and ivy"
+                    loading="lazy"
+                  />
+                  <span class="product-card-badge">New</span>
+                </div>
+                <div class="product-card-info">
+                  <p class="product-card-category">Clothing</p>
+                  <h3 class="product-card-title">Nature Reclaims T-Shirt</h3>
+                  <p class="product-card-price">€36</p>
+                </div>
+              </a>
+            </li>
+            <li class="featured-item">
+              <a class="product-card" href="./product.html?id=cap">
+                <div class="product-card-media">
+                  <img
+                    class="product-card-img"
+                    src="./img/products/cap.jpg"
+                    srcset="
+                      ./img/products/cap.jpg    344w,
+                      ./img/products/cap@2x.jpg 688w
+                    "
+                    sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                    width="344"
+                    height="430"
+                    alt="Olive cap with an embroidered sprout emblem"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="product-card-info">
+                  <p class="product-card-category">Accessories</p>
+                  <h3 class="product-card-title">The Zone Cap</h3>
+                  <p class="product-card-price">€24</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <p class="featured-note">
+            Illustrative products and placeholder prices — not live inventory.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <load src="partials/en/footer.html" />
+    <load src="partials/en/cart-drawer.html" />
 
     <script type="module" src="./main.js"></script>
   </body>

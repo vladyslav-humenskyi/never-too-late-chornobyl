@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop all — Never Too Late</title>
+    <meta
+      name="description"
+      content="All Never Too Late products: clothing, accessories and prints."
+    />
+    <link rel="alternate" hreflang="en" href="./catalog.html" />
+    <link rel="alternate" hreflang="uk" href="./ua/catalog.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="catalog">
+    <load src="partials/en/header.html" page="catalog" shop=" is-current" />
+    <load
+      src="partials/en/mobile-menu.html"
+      page="catalog"
+      shop=" is-current"
+    />
+
+    <main class="page-main">
+      <div class="catalog-intro">
+        <div class="container catalog-intro-container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item">
+                <a class="breadcrumb-link" href="./index.html">Home</a>
+              </li>
+              <li class="breadcrumb-item">
+                <svg
+                  class="breadcrumb-sep"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                >
+                  <use href="./img/icons.svg#icon-chevron-right"></use></svg
+                ><a class="breadcrumb-link" href="./catalog.html">Shop</a>
+              </li>
+              <li class="breadcrumb-item">
+                <svg
+                  class="breadcrumb-sep"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                >
+                  <use href="./img/icons.svg#icon-chevron-right"></use></svg
+                ><span aria-current="page">All products</span>
+              </li>
+            </ol>
+          </nav>
+          <div class="catalog-title-row">
+            <h1 class="catalog-title">Shop all</h1>
+            <p class="mono-label" data-catalog-count aria-live="polite">
+              8 products
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="container catalog-toolbar-container">
+          <ul class="catalog-filters" aria-label="Filter by category">
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="true"
+                data-filter="all"
+              >
+                All<span class="filter-chip-count">8</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="clothing"
+              >
+                Clothing<span class="filter-chip-count">4</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="accessories"
+              >
+                Accessories<span class="filter-chip-count">3</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="prints"
+              >
+                Prints<span class="filter-chip-count">1</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container catalog-grid">
+        <ul class="catalog-list">
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=hoodie">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/hoodie.jpg"
+                  srcset="
+                    ./img/products/hoodie.jpg    344w,
+                    ./img/products/hoodie@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Black hoodie with a print of an apartment block in a wreath of leaves"
+                  loading="lazy"
+                />
+                <span class="product-card-badge">New</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Clothing</p>
+                <h2 class="product-card-title">Never Too Late Hoodie</h2>
+                <p class="product-card-price">€69</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=wheel">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/wheel.jpg"
+                  srcset="
+                    ./img/products/wheel.jpg    344w,
+                    ./img/products/wheel@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Off-white T-shirt with a Pripyat Ferris wheel print"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Clothing</p>
+                <h2 class="product-card-title">Pripyat Wheel T-Shirt</h2>
+                <p class="product-card-price">€34</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=nature">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/nature.jpg"
+                  srcset="
+                    ./img/products/nature.jpg    344w,
+                    ./img/products/nature@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Dark green T-shirt with a print of a window overgrown with ferns and ivy"
+                  loading="lazy"
+                />
+                <span class="product-card-badge">New</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Clothing</p>
+                <h2 class="product-card-title">Nature Reclaims T-Shirt</h2>
+                <p class="product-card-price">€36</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=archive">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/archive.jpg"
+                  srcset="
+                    ./img/products/archive.jpg    344w,
+                    ./img/products/archive@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Charcoal hoodie with a technical line drawing and the year 1986"
+                  loading="lazy"
+                />
+                <span class="product-card-badge is-archive">Archive</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Clothing</p>
+                <h2 class="product-card-title">Archive 1986 Hoodie</h2>
+                <p class="product-card-price">€74</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=cap">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/cap.jpg"
+                  srcset="
+                    ./img/products/cap.jpg    344w,
+                    ./img/products/cap@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Olive cap with an embroidered sprout emblem"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Accessories</p>
+                <h2 class="product-card-title">The Zone Cap</h2>
+                <p class="product-card-price">€24</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=mug">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/mug.jpg"
+                  srcset="
+                    ./img/products/mug.jpg    344w,
+                    ./img/products/mug@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="White enamel mug with a green print of an apartment block among trees"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Accessories</p>
+                <h2 class="product-card-title">Chornobyl Enamel Mug</h2>
+                <p class="product-card-price">€18</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=tote">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/tote.jpg"
+                  srcset="
+                    ./img/products/tote.jpg    344w,
+                    ./img/products/tote@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Natural canvas tote bag with the apartment-block wreath emblem"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Accessories</p>
+                <h2 class="product-card-title">Never Too Late Tote Bag</h2>
+                <p class="product-card-price">€22</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="prints">
+            <a class="product-card" href="./product.html?id=poster">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="./img/products/poster.jpg"
+                  srcset="
+                    ./img/products/poster.jpg    344w,
+                    ./img/products/poster@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Poster of the Pripyat Ferris wheel surrounded by trees"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Prints</p>
+                <h2 class="product-card-title">Pripyat Poster</h2>
+                <p class="product-card-price">€29</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <p class="mono-caption catalog-note">
+          Illustrative products and placeholder prices — not live inventory.
+        </p>
+      </div>
+    </main>
+
+    <load src="partials/en/footer.html" />
+    <load src="partials/en/cart-drawer.html" />
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

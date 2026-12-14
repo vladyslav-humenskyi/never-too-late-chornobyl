@@ -1,0 +1,83 @@
+.footer {
+  padding: 48px 0 32px;
+  border-top: 1px solid #344139;
+  background-color: #101715;
+  color: #a7ada6;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'logo social'
+    'nav nav'
+    'copy copy';
+  align-items: center;
+  gap: 24px 0;
+}
+
+.footer .logo {
+  grid-area: logo;
+}
+
+.footer .social-list {
+  grid-area: social;
+  justify-self: end;
+}
+
+.footer-nav {
+  grid-area: nav;
+}
+
+.footer-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 14px;
+  line-height: 1.43;
+}
+
+.footer-nav-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-nav-list li + li::before {
+  content: '·';
+  opacity: 0.5;
+}
+
+.footer-nav-link {
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-nav-link:hover,
+.footer-nav-link:focus-visible {
+  opacity: 0.5;
+}
+
+.footer-copy {
+  grid-area: copy;
+  padding-top: 24px;
+  border-top: 1px solid #344139;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+@media screen and (min-width: 1440px) {
+  .footer {
+    padding-top: 56px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-areas:
+      'logo nav social'
+      'copy copy copy';
+    row-gap: 32px;
+  }
+}

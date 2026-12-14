@@ -1,0 +1,51 @@
+.trust {
+  padding: 24px 0;
+  background-color: #1c2923;
+  color: #e8e8da;
+}
+
+.trust-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  line-height: 1.43;
+}
+
+.trust-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .trust {
+    padding: 28px 0;
+  }
+
+  .trust-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 24px;
+  }
+
+  .trust-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .trust-list {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .trust-item {
+    width: auto;
+  }
+}

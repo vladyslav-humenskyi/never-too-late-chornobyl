@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Усі товари — Never Too Late</title>
+    <meta
+      name="description"
+      content="Усі товари Never Too Late: одяг, аксесуари й принти."
+    />
+    <link rel="alternate" hreflang="en" href="../catalog.html" />
+    <link rel="alternate" hreflang="uk" href="./catalog.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="catalog">
+    <load src="partials/ua/header.html" page="catalog" shop=" is-current" />
+    <load
+      src="partials/ua/mobile-menu.html"
+      page="catalog"
+      shop=" is-current"
+    />
+
+    <main class="page-main">
+      <div class="catalog-intro">
+        <div class="container catalog-intro-container">
+          <nav class="breadcrumb" aria-label="Навігаційний ланцюжок">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item">
+                <a class="breadcrumb-link" href="./index.html">Головна</a>
+              </li>
+              <li class="breadcrumb-item">
+                <svg
+                  class="breadcrumb-sep"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                >
+                  <use href="../img/icons.svg#icon-chevron-right"></use></svg
+                ><a class="breadcrumb-link" href="./catalog.html">Магазин</a>
+              </li>
+              <li class="breadcrumb-item">
+                <svg
+                  class="breadcrumb-sep"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                >
+                  <use href="../img/icons.svg#icon-chevron-right"></use></svg
+                ><span aria-current="page">Усі товари</span>
+              </li>
+            </ol>
+          </nav>
+          <div class="catalog-title-row">
+            <h1 class="catalog-title">Усі товари</h1>
+            <p class="mono-label" data-catalog-count aria-live="polite">
+              8 товарів
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="container catalog-toolbar-container">
+          <ul class="catalog-filters" aria-label="Фільтр за категорією">
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="true"
+                data-filter="all"
+              >
+                Усі<span class="filter-chip-count">8</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="clothing"
+              >
+                Одяг<span class="filter-chip-count">4</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="accessories"
+              >
+                Аксесуари<span class="filter-chip-count">3</span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-chip"
+                type="button"
+                aria-pressed="false"
+                data-filter="prints"
+              >
+                Принти<span class="filter-chip-count">1</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container catalog-grid">
+        <ul class="catalog-list">
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=hoodie">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/hoodie.jpg"
+                  srcset="
+                    ../img/products/hoodie.jpg    344w,
+                    ../img/products/hoodie@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Чорне худі з принтом багатоповерхівки у вінку з листя"
+                  loading="lazy"
+                />
+                <span class="product-card-badge">Нове</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Одяг</p>
+                <h2 class="product-card-title">Худі Never Too Late</h2>
+                <p class="product-card-price">€69</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=wheel">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/wheel.jpg"
+                  srcset="
+                    ../img/products/wheel.jpg    344w,
+                    ../img/products/wheel@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Світла футболка з принтом колеса огляду в Прип’яті"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Одяг</p>
+                <h2 class="product-card-title">Футболка «Колесо Прип’яті»</h2>
+                <p class="product-card-price">€34</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=nature">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/nature.jpg"
+                  srcset="
+                    ../img/products/nature.jpg    344w,
+                    ../img/products/nature@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Темно-зелена футболка з принтом вікна, порослого папороттю й плющем"
+                  loading="lazy"
+                />
+                <span class="product-card-badge">Нове</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Одяг</p>
+                <h2 class="product-card-title">
+                  Футболка «Природа повертається»
+                </h2>
+                <p class="product-card-price">€36</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="clothing">
+            <a class="product-card" href="./product.html?id=archive">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/archive.jpg"
+                  srcset="
+                    ../img/products/archive.jpg    344w,
+                    ../img/products/archive@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Графітове худі з технічним кресленням і роком 1986"
+                  loading="lazy"
+                />
+                <span class="product-card-badge is-archive">Архів</span>
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Одяг</p>
+                <h2 class="product-card-title">Худі «Архів 1986»</h2>
+                <p class="product-card-price">€74</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=cap">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/cap.jpg"
+                  srcset="
+                    ../img/products/cap.jpg    344w,
+                    ../img/products/cap@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Оливкова кепка з вишитою емблемою паростка"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Аксесуари</p>
+                <h2 class="product-card-title">Кепка «Зона»</h2>
+                <p class="product-card-price">€24</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=mug">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/mug.jpg"
+                  srcset="
+                    ../img/products/mug.jpg    344w,
+                    ../img/products/mug@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Біла емальована кружка із зеленим принтом багатоповерхівки серед дерев"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Аксесуари</p>
+                <h2 class="product-card-title">
+                  Емальована кружка «Чорнобиль»
+                </h2>
+                <p class="product-card-price">€18</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="accessories">
+            <a class="product-card" href="./product.html?id=tote">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/tote.jpg"
+                  srcset="
+                    ../img/products/tote.jpg    344w,
+                    ../img/products/tote@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Шопер із натурального полотна з емблемою багатоповерхівок у вінку"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Аксесуари</p>
+                <h2 class="product-card-title">Шопер Never Too Late</h2>
+                <p class="product-card-price">€22</p>
+              </div>
+            </a>
+          </li>
+          <li class="catalog-item" data-category="prints">
+            <a class="product-card" href="./product.html?id=poster">
+              <div class="product-card-media">
+                <img
+                  class="product-card-img"
+                  src="../img/products/poster.jpg"
+                  srcset="
+                    ../img/products/poster.jpg    344w,
+                    ../img/products/poster@2x.jpg 688w
+                  "
+                  sizes="(min-width: 1440px) 302px, (min-width: 768px) calc((100vw - 80px) / 2), calc((100vw - 44px) / 2)"
+                  width="344"
+                  height="430"
+                  alt="Постер із колесом огляду в Прип’яті серед дерев"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card-info">
+                <p class="product-card-category">Принти</p>
+                <h2 class="product-card-title">Постер «Прип’ять»</h2>
+                <p class="product-card-price">€29</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <p class="mono-caption catalog-note">
+          Ілюстративні товари й ціни — не реальний асортимент.
+        </p>
+      </div>
+    </main>
+
+    <load src="partials/ua/footer.html" />
+    <load src="partials/ua/cart-drawer.html" />
+
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>

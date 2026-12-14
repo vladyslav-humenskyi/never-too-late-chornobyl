@@ -1,0 +1,136 @@
+<div
+  class="mobile-menu"
+  id="mobile-menu"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Menu"
+>
+  <div class="mobile-menu-top">
+    <a class="logo" href="./index.html" aria-label="Never Too Late — Home">
+      <img
+        class="logo-mark"
+        src="./img/header/logo-mark.svg"
+        width="40"
+        height="40"
+        alt=""
+      />
+      <span class="logo-text" aria-hidden="true"
+        ><span class="logo-title">Never Too Late</span
+        ><span class="logo-subtitle">Chornobyl</span></span
+      >
+    </a>
+    <button
+      class="icon-btn"
+      type="button"
+      aria-label="Close menu"
+      data-menu-close
+    >
+      <svg width="22" height="22" aria-hidden="true">
+        <use href="./img/icons.svg#icon-close"></use>
+      </svg>
+    </button>
+  </div>
+  <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+    <ul>
+      <li>
+        <a class="mobile-menu-link{{shop}}" href="./catalog.html"
+          ><span class="mobile-menu-link-title">Shop</span
+          ><span class="mobile-menu-link-meta">8 products</span></a
+        >
+      </li>
+      <li>
+        <button
+          class="mobile-menu-link"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="cart"
+          data-cart-open
+        >
+          <span class="mobile-menu-link-title">Cart</span
+          ><span class="mobile-menu-link-meta" data-cart-meta></span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+  <div class="mobile-menu-browse">
+    <p class="mobile-menu-label">Browse</p>
+    <ul class="mobile-menu-categories">
+      <li>
+        <a class="mobile-menu-category" href="./catalog.html?category=clothing"
+          >Clothing</a
+        >
+      </li>
+      <li>
+        <a
+          class="mobile-menu-category"
+          href="./catalog.html?category=accessories"
+          >Accessories</a
+        >
+      </li>
+      <li>
+        <a class="mobile-menu-category" href="./catalog.html?category=prints"
+          >Prints</a
+        >
+      </li>
+    </ul>
+  </div>
+  <div class="mobile-menu-footer">
+    <ul class="lang-switch" aria-label="Language">
+      <li>
+        <a
+          class="lang-switch-link"
+          href="./{{page}}.html"
+          hreflang="en"
+          lang="en"
+          aria-current="true"
+          >EN</a
+        >
+      </li>
+      <li>
+        <a
+          class="lang-switch-link"
+          href="./ua/{{page}}.html"
+          hreflang="uk"
+          lang="uk"
+          >UA</a
+        >
+      </li>
+    </ul>
+    <ul class="social-list">
+      <li>
+        <a
+          class="icon-btn"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          ><svg width="22" height="22" aria-hidden="true">
+            <use href="./img/icons.svg#icon-instagram"></use></svg
+        ></a>
+      </li>
+      <li>
+        <a
+          class="icon-btn"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook"
+          ><svg width="22" height="22" aria-hidden="true">
+            <use href="./img/icons.svg#icon-facebook"></use></svg
+        ></a>
+      </li>
+      <li>
+        <a
+          class="icon-btn"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="YouTube"
+          ><svg width="22" height="22" aria-hidden="true">
+            <use href="./img/icons.svg#icon-youtube"></use></svg
+        ></a>
+      </li>
+    </ul>
+    <p class="mobile-menu-tagline">Nature always finds a way.</p>
+  </div>
+</div>
